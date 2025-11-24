@@ -1,0 +1,5 @@
+com\ims\InventoryManagementSystemApplication.class
+com\ims\app\repository\ProductRepository.class
+com\ims\app\controller\ProductViewController.class
+com\ims\app\service\ProductService.class
+com\ims\app\model\Product.class
